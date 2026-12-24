@@ -1,0 +1,78 @@
+{
+  "ratha-saptami": {
+    "start": "2027-02-13T03:00",
+    "end": "2027-02-14T02:08"
+  },
+  "maha-shivaratri": {
+    "start": "2027-03-06T12:05",
+    "end": "2027-03-07T13:47"
+  },
+  "ugadi": {
+    "start": "2027-04-07T05:22",
+    "end": "2027-04-08T04:30"
+  },
+  "rama-navami": {
+    "start": "2027-04-14T15:25",
+    "end": "2027-04-15T13:22"
+  },
+  "akshaya-tritiya": {
+    "start": "2027-05-08T11:44",
+    "end": "2027-05-09T09:04"
+  },
+  "bheemana-amavasya": {
+    "start": "2027-08-01T19:21",
+    "end": "2027-08-02T15:36"
+  },
+  "nagara-panchami": {
+    "start": "2027-08-06T02:28",
+    "end": "2027-08-07T00:24"
+  },
+  "varamahalakshmi": {
+    "start": "2027-08-13T03:01",
+    "end": "2027-08-14T05:22"
+  },
+  "krishna-janmashtami": {
+    "start": "2027-08-24T20:26",
+    "end": "2027-08-25T19:21"
+  },
+  "gowri-habba": {
+    "start": "2027-09-02T16:51",
+    "end": "2027-09-03T14:20"
+  },
+  "ganesha-chaturthi": {
+    "start": "2027-09-03T14:20",
+    "end": "2027-09-04T12:27"
+  },
+  "navaratri": {
+    "start": "2027-09-30T08:07",
+    "end": "2027-10-01T05:36"
+  },
+  "ayudha-pooja": {
+    "start": "2027-10-08T06:29",
+    "end": "2027-10-09T09:03"
+  },
+  "vijayadashami": {
+    "start": "2027-10-09T09:03",
+    "end": "2027-10-10T11:42"
+  },
+  "naraka-chaturdashi": {
+    "start": "2027-10-27T22:51",
+    "end": "2027-10-28T20:49"
+  },
+  "lakshmi-pooja": {
+    "start": "2027-10-28T20:49",
+    "end": "2027-10-29T19:07"
+  },
+  "balipadyami": {
+    "start": "2027-10-29T19:07",
+    "end": "2027-10-30T17:53"
+  },
+  "tulasi-pooja": {
+    "start": "2027-11-10T09:12",
+    "end": "2027-11-11T10:08"
+  },
+  "subrahmanya-shashti": {
+    "start": "2027-12-03T16:15",
+    "end": "2027-12-04T18:57"
+  }
+}
