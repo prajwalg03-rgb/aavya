@@ -1,3 +1,5 @@
+import type { Language } from '@/data/types';
+
 export const color = {
   leaf: '#0E4B3A',
   leafDeep: '#093428',
@@ -16,6 +18,21 @@ export const font = {
   semibold: 'AnekKannada_600SemiBold',
   bold: 'AnekKannada_700Bold',
 };
+
+/** The same family drawn for Hindi and Sanskrit. */
+export const devanagari: typeof font = {
+  regular: 'AnekDevanagari_400Regular',
+  medium: 'AnekDevanagari_500Medium',
+  semibold: 'AnekDevanagari_600SemiBold',
+  bold: 'AnekDevanagari_700Bold',
+};
+
+/** The only cut of the family with the dotted letters of romanised Sanskrit. */
+export const romanFont = 'AnekLatin_400Regular';
+
+export function fontsFor(language: Language) {
+  return language === 'hi' ? devanagari : font;
+}
 
 /** Keeps lines readable on tablets and the web. */
 export const maxWidth = 640;
