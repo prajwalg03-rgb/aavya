@@ -53,3 +53,18 @@ export type Kit = {
   /** Things the family buys fresh, because they would not survive shipping. */
   fresh: string[];
 };
+
+export type Language = 'kn' | 'hi' | 'en';
+export type Localized = Record<Language, string>;
+
+export type StageId = 'students' | 'pregnancy' | 'newborn' | 'business';
+
+export type Verse = {
+  /** Chapter and verse, a key in gita-sanskrit.json. */
+  ref: string;
+  meaning: Localized;
+  /** For a verse whose sentence runs on into the next one. */
+  note?: Localized;
+  /** One small thing to do today, written for the life stage. */
+  today: Localized;
+};
