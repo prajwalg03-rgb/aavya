@@ -42,11 +42,11 @@ export default function RootLayout() {
       <StatusBar style="light" />
       <Stack
         screenOptions={{
-          headerStyle: { backgroundColor: color.leaf },
-          headerTintColor: color.rice,
+          headerStyle: { backgroundColor: color.saffron },
+          headerTintColor: color.sandal,
           headerTitleStyle: { fontFamily: font.semibold },
           headerShadowVisible: false,
-          contentStyle: { backgroundColor: color.rice },
+          contentStyle: { backgroundColor: color.sandal },
         }}
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false, title: 'Aavya' }} />

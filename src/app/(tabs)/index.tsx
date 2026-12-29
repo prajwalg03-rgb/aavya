@@ -97,10 +97,10 @@ export default function TodayScreen() {
 }
 
 const styles = StyleSheet.create({
-  loading: { flex: 1, backgroundColor: color.leaf },
-  ground: { backgroundColor: color.leaf, paddingBottom: 28 },
+  loading: { flex: 1, backgroundColor: color.saffron },
+  ground: { backgroundColor: color.saffron, paddingBottom: 28 },
   column: { width: '100%', maxWidth, alignSelf: 'center', paddingHorizontal: 20 },
-  brand: { fontFamily: font.bold, fontSize: 22, lineHeight: 30, color: color.rice },
+  brand: { fontFamily: font.bold, fontSize: 22, lineHeight: 30, color: color.sandal },
   top: {
     flexDirection: 'row',
     flexWrap: 'wrap',
@@ -108,21 +108,21 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     marginBottom: 12,
   },
-  heading: { marginTop: 26, fontSize: 18, lineHeight: 28, color: color.turmeric },
-  sanskrit: { marginTop: 6, fontSize: 25, lineHeight: 42, color: color.rice },
+  heading: { marginTop: 26, fontSize: 18, lineHeight: 28, color: color.onSaffronSoft },
+  sanskrit: { marginTop: 6, fontSize: 25, lineHeight: 42, color: color.sandal },
   roman: {
     marginTop: 12,
     fontFamily: romanFont,
     fontSize: 17,
     lineHeight: 27,
-    color: color.onLeafSoft,
+    color: color.onSaffronSoft,
   },
-  source: { marginTop: 12, fontSize: 16, lineHeight: 26, color: color.onLeafSoft },
+  source: { marginTop: 12, fontSize: 16, lineHeight: 26, color: color.onSaffronSoft },
   page: { paddingTop: 24, gap: 26 },
-  label: { fontSize: 17, lineHeight: 28, color: color.leaf },
+  label: { fontSize: 17, lineHeight: 28, color: color.kumkum },
   meaning: { marginTop: 2, fontSize: 20, lineHeight: 32, color: color.ink },
   gap: { marginTop: 8 },
-  today: { borderLeftWidth: 3, borderLeftColor: color.turmeric, paddingLeft: 14 },
+  today: { borderLeftWidth: 3, borderLeftColor: color.saffron, paddingLeft: 14 },
   action: { fontSize: 18, lineHeight: 29, color: color.ink },
   note: { fontSize: 15, lineHeight: 24, color: color.inkSoft },
 });

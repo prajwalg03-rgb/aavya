@@ -11,7 +11,7 @@ type Props<Id extends string> = {
   onChoose: (id: Id) => void;
 };
 
-/** A row of options on the green ground, one of them chosen. */
+/** A row of options on the saffron ground, one of them chosen. */
 export function ChoiceRow<Id extends string>({ label, choices, chosen, onChoose }: Props<Id>) {
   return (
     <View style={styles.row} accessibilityRole="radiogroup" accessibilityLabel={label}>
@@ -46,9 +46,9 @@ const styles = StyleSheet.create({
     paddingVertical: 5,
     borderRadius: 20,
     borderWidth: 1,
-    borderColor: color.onLeafSoft,
+    borderColor: color.onSaffronSoft,
   },
   checked: { backgroundColor: color.turmeric, borderColor: color.turmeric },
-  text: { fontSize: 16, lineHeight: 24, color: color.rice },
-  checkedText: { color: color.leafDeep },
+  text: { fontSize: 16, lineHeight: 24, color: color.sandal },
+  checkedText: { color: color.ink },
 });

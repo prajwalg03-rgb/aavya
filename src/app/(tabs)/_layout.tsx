@@ -14,14 +14,14 @@ export default function TabLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        sceneStyle: { backgroundColor: color.rice },
-        tabBarActiveTintColor: color.leaf,
+        sceneStyle: { backgroundColor: color.sandal },
+        tabBarActiveTintColor: color.saffron,
         tabBarInactiveTintColor: color.inkSoft,
         tabBarLabelStyle: { fontFamily: font.semibold, fontSize: 13, lineHeight: 18 },
         tabBarStyle: {
           height: BAR_HEIGHT + insets.bottom,
           paddingTop: 4,
-          backgroundColor: color.rice,
+          backgroundColor: color.sandal,
           borderTopColor: color.line,
         },
       }}
