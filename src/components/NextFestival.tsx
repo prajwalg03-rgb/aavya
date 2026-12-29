@@ -22,7 +22,7 @@ export function NextFestival({ festival, today }: Props) {
         {festival && kit ? (
           <>
             <View style={styles.moon}>
-              <MoonDisc lunar={festival.lunar} size={190} dark={color.leafDeep} />
+              <MoonDisc lunar={festival.lunar} size={190} dark={color.kumkum} />
             </View>
             <Text style={styles.countdown}>{countdown(today, festival.date)}</Text>
             <Text style={styles.name} accessibilityRole="header">
@@ -51,29 +51,29 @@ export function NextFestival({ festival, today }: Props) {
 }
 
 const styles = StyleSheet.create({
-  ground: { backgroundColor: color.leaf, overflow: 'hidden', paddingBottom: 28 },
+  ground: { backgroundColor: color.saffron, overflow: 'hidden', paddingBottom: 28 },
   column: { width: '100%', maxWidth, alignSelf: 'center', paddingHorizontal: 20 },
-  brand: { fontFamily: font.bold, fontSize: 22, lineHeight: 30, color: color.rice },
+  brand: { fontFamily: font.bold, fontSize: 22, lineHeight: 30, color: color.sandal },
   moon: { position: 'absolute', top: -40, right: -40 },
   countdown: {
     marginTop: 112,
     fontFamily: font.semibold,
     fontSize: 18,
     lineHeight: 26,
-    color: color.turmeric,
+    color: color.onSaffronSoft,
   },
-  name: { fontFamily: font.bold, fontSize: 44, lineHeight: 50, letterSpacing: -0.6, color: color.rice },
-  nameKn: { fontFamily: font.medium, fontSize: 25, lineHeight: 38, color: color.rice },
-  date: { marginTop: 4, fontFamily: font.regular, fontSize: 17, lineHeight: 26, color: color.onLeafSoft },
+  name: { fontFamily: font.bold, fontSize: 44, lineHeight: 50, letterSpacing: -0.6, color: color.sandal },
+  nameKn: { fontFamily: font.medium, fontSize: 25, lineHeight: 38, color: color.sandal },
+  date: { marginTop: 4, fontFamily: font.regular, fontSize: 17, lineHeight: 26, color: color.onSaffronSoft },
   buttonArea: { marginTop: 20, alignSelf: 'flex-start' },
   button: {
     minHeight: 48,
     justifyContent: 'center',
     paddingHorizontal: 22,
     borderRadius: 24,
-    backgroundColor: color.turmeric,
+    backgroundColor: color.kumkum,
   },
   buttonPressed: { opacity: 0.8 },
-  buttonText: { fontFamily: font.semibold, fontSize: 17, lineHeight: 24, color: color.leafDeep },
-  done: { marginTop: 48, fontFamily: font.medium, fontSize: 22, lineHeight: 32, color: color.rice },
+  buttonText: { fontFamily: font.semibold, fontSize: 17, lineHeight: 24, color: color.sandal },
+  done: { marginTop: 48, fontFamily: font.medium, fontSize: 22, lineHeight: 32, color: color.sandal },
 });

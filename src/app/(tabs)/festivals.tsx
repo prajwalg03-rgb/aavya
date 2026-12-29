@@ -49,7 +49,7 @@ const styles = StyleSheet.create({
   intro: { width: '100%', maxWidth, alignSelf: 'center', paddingHorizontal: 20, paddingTop: 28, gap: 4 },
   title: { fontFamily: font.bold, fontSize: 26, lineHeight: 34, color: color.ink },
   monthBar: {
-    backgroundColor: color.rice,
+    backgroundColor: color.sandal,
     borderBottomWidth: 1,
     borderBottomColor: color.line,
     paddingTop: 18,
@@ -63,6 +63,6 @@ const styles = StyleSheet.create({
     fontFamily: font.semibold,
     fontSize: 17,
     lineHeight: 24,
-    color: color.leaf,
+    color: color.kumkum,
   },
 });

@@ -7,7 +7,7 @@ import { color } from '@/theme';
 type Props = { lunar?: LunarDay; size: number; dark?: string };
 
 /** The moon as it stands on the festival's tithi, or a full sun for solar festivals. */
-export function MoonDisc({ lunar, size, dark = color.leaf }: Props) {
+export function MoonDisc({ lunar, size, dark = color.kumkum }: Props) {
   const lit = lunar ? litMoonPath(lunar.tithi, 48) : null;
   return (
     <Svg
