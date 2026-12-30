@@ -32,7 +32,7 @@ export default function FestivalScreen() {
       <View style={styles.missing}>
         <Stack.Screen options={{ title: 'Not found' }} />
         <Text style={styles.text}>This festival is not in the 2027 calendar.</Text>
-        <Link href="/" style={styles.link}>
+        <Link href="/panchanga" style={styles.link}>
           See all festivals
         </Link>
       </View>
@@ -54,7 +54,7 @@ export default function FestivalScreen() {
             <Text style={styles.nameKn}>{festival.nameKn}</Text>
             <Text style={styles.date}>{longDate(festival.date)}</Text>
           </View>
-          <MoonDisc lunar={lunar} size={84} dark={color.leafDeep} />
+          <MoonDisc lunar={lunar} size={84} dark={color.kumkum} />
         </View>
       </View>
 
@@ -118,12 +118,12 @@ export default function FestivalScreen() {
 
 const styles = StyleSheet.create({
   column: { width: '100%', maxWidth, alignSelf: 'center', paddingHorizontal: 20 },
-  top: { backgroundColor: color.leaf, paddingBottom: 26, paddingTop: 4 },
+  top: { backgroundColor: color.saffron, paddingBottom: 26, paddingTop: 4 },
   topRow: { flexDirection: 'row', alignItems: 'center', gap: 16 },
   topText: { flex: 1 },
-  name: { fontFamily: font.bold, fontSize: 34, lineHeight: 40, letterSpacing: -0.4, color: color.rice },
-  nameKn: { fontFamily: font.medium, fontSize: 22, lineHeight: 34, color: color.rice },
-  date: { fontFamily: font.regular, fontSize: 17, lineHeight: 26, color: color.onLeafSoft },
+  name: { fontFamily: font.bold, fontSize: 34, lineHeight: 40, letterSpacing: -0.4, color: color.sandal },
+  nameKn: { fontFamily: font.medium, fontSize: 22, lineHeight: 34, color: color.sandal },
+  date: { fontFamily: font.regular, fontSize: 17, lineHeight: 26, color: color.onSaffronSoft },
   page: { paddingTop: 22, gap: 18 },
   text: { fontFamily: font.regular, fontSize: 17, lineHeight: 26, color: color.ink },
   strong: { fontFamily: font.semibold, fontSize: 17, lineHeight: 26, color: color.ink },
@@ -137,7 +137,7 @@ const styles = StyleSheet.create({
     gap: 16,
   },
   kitName: { flex: 1, fontFamily: font.bold, fontSize: 25, lineHeight: 32, color: color.ink },
-  price: { fontFamily: font.bold, fontSize: 25, lineHeight: 32, color: color.leaf },
+  price: { fontFamily: font.bold, fontSize: 25, lineHeight: 32, color: color.kumkum },
   list: { marginTop: -12 },
   item: {
     flexDirection: 'row',
@@ -155,7 +155,7 @@ const styles = StyleSheet.create({
     fontFamily: font.semibold,
     fontSize: 17,
     lineHeight: 26,
-    color: color.leaf,
+    color: color.kumkum,
     textDecorationLine: 'underline',
   },
 });

@@ -37,8 +37,13 @@ export function monthName(date: CalendarDate): string {
   return MONTHS[Number(date.slice(5, 7)) - 1];
 }
 
+/** 0 is Sunday. */
+export function weekdayIndex(date: CalendarDate): number {
+  return new Date(toUtc(date)).getUTCDay();
+}
+
 export function weekday(date: CalendarDate): string {
-  return WEEKDAYS[new Date(toUtc(date)).getUTCDay()];
+  return WEEKDAYS[weekdayIndex(date)];
 }
 
 export function shortDate(date: CalendarDate): string {
@@ -51,6 +56,10 @@ export function longDate(date: CalendarDate): string {
 
 export function daysBetween(from: CalendarDate, to: CalendarDate): number {
   return Math.round((toUtc(to) - toUtc(from)) / DAY_MS);
+}
+
+export function addDays(date: CalendarDate, days: number): CalendarDate {
+  return new Date(toUtc(date) + days * DAY_MS).toISOString().slice(0, 10);
 }
 
 export function countdown(from: CalendarDate, to: CalendarDate): string {
