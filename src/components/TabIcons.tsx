@@ -25,7 +25,7 @@ export function LampIcon({ color, size, focused }: Props) {
   );
 }
 
-/** A crescent, for the festival calendar. */
+/** A crescent, for the Panchanga and festivals. */
 export function MoonIcon({ color, size, focused }: Props) {
   return (
     <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">

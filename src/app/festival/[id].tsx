@@ -32,7 +32,7 @@ export default function FestivalScreen() {
       <View style={styles.missing}>
         <Stack.Screen options={{ title: 'Not found' }} />
         <Text style={styles.text}>This festival is not in the 2027 calendar.</Text>
-        <Link href="/festivals" style={styles.link}>
+        <Link href="/panchanga" style={styles.link}>
           See all festivals
         </Link>
       </View>

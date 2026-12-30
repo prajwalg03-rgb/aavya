@@ -5,8 +5,8 @@ import { ChoiceRow } from '@/components/ChoiceRow';
 import { VERSES_CHECKED } from '@/data/release';
 import { languages, stages, verseStrings } from '@/data/strings';
 import { toKannada, toRoman } from '@/lib/script';
+import { useSettings } from '@/lib/useSettings';
 import { useToday } from '@/lib/useToday';
-import { useVerseSettings } from '@/lib/useVerseSettings';
 import { sanskritLines, verseForDay } from '@/lib/verse';
 import { color, devanagari, font, fontsFor, maxWidth, romanFont } from '@/theme';
 
@@ -16,7 +16,7 @@ const NBSP = '\u00a0';
 export default function TodayScreen() {
   const insets = useSafeAreaInsets();
   const today = useToday();
-  const { settings, setLanguage, setStage } = useVerseSettings();
+  const { settings, setLanguage, setStage } = useSettings();
 
   if (!settings) return <View style={styles.loading} />;
 
